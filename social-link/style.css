@@ -1,0 +1,119 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* this is thhe styling for the page */
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #141414;
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* this is for profile card */
+.profile-card {
+    width: 384px;
+    padding: 40px;
+
+    background-color: #1f1f1f;
+
+    border-radius: 12px;
+
+    text-align: center;
+}
+
+
+/* thisis for profile image */
+.profile-image {
+    width: 88px;
+    height: 88px;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+
+    margin-bottom: 24px;
+}
+
+
+/* thisis the styling for the name */
+h1 {
+    font-size: 24px;
+    font-weight: 600;
+
+    margin-bottom: 8px;
+}
+
+
+/* the location */
+.location {
+    color: #c4f82a;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    margin-bottom: 24px;
+}
+
+
+/* the Description */
+.description {
+    font-size: 14px;
+
+    margin-bottom: 24px;
+}
+
+
+/* the Social links list */
+.social-links {
+    list-style: none;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+}
+
+
+/* the Links */
+.social-links a {
+    display: block;
+
+    width: 100%;
+
+    padding: 14px;
+
+    background-color: #333333;
+
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: 0.2s ease;
+}
+
+
+/* thhis gives it the Hover effect */
+.social-links a:hover {
+    background-color: #c4f82a;
+    color: #141414;
+}
+
+
+}
